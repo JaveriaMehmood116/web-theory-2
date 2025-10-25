@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brewtiful Moments | Coffee Menu</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-mug-hot coffee-icon"></i>
+                Brewtiful Moments
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#menu">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#add-item">Add Item</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <div class="coffee-header text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold">Our Artisanal Coffee Selection</h1>
+            <p class="lead">Handcrafted with passion, served with perfection</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- Search Section -->
+        <div class="search-container">
+            <div class="row align-items-center">
+                <div class="col-md-8">
+                    <div class="input-group">
+                        <span class="input-group-text bg-light border-end-0">
+                            <i class="fas fa-search coffee-icon"></i>
+                        </span>
+                        <input type="text" id="searchInput" class="form-control border-start-0" placeholder="Search for your favorite coffee...">
+                    </div>
+                </div>
+                <div class="col-md-4 mt-2 mt-md-0">
+                    <button id="clearSearch" class="btn btn-outline-secondary w-100">
+                        <i class="fas fa-times me-1"></i> Clear Search
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu Items -->
+        <div id="menu" class="row">
+            <!-- Menu items will be dynamically loaded here -->
+        </div>
+
+        <!-- Add Item Form -->
+        <div id="add-item" class="form-container">
+            <h3 class="mb-4"><i class="fas fa-plus-circle coffee-icon"></i> Add New Coffee Item</h3>
+            <form id="addItemForm">
+                <div class="row">
+                    <div class="col-md-4 mb-3">
+                        <label for="itemName" class="form-label">Coffee Name</label>
+                        <input type="text" class="form-control" id="itemName" required>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <label for="itemPrice" class="form-label">Price (Rs.)</label>
+                        <input type="number" class="form-control" id="itemPrice" step="1" min="0" required>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <label for="itemImage" class="form-label">Image URL</label>
+                        <input type="url" class="form-control" id="itemImage" required>
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label for="itemDescription" class="form-label">Description</label>
+                    <textarea class="form-control" id="itemDescription" rows="3" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-coffee">
+                    <i class="fas fa-coffee me-1"></i> Add to Menu
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-center">
+        <div class="container">
+            <h4>Brewtiful Moments</h4>
+            <p class="mb-3">Where every cup tells a story</p>
+            <div class="mb-3">
+                <a href="#" class="footer-icon"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="footer-icon"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="footer-icon"><i class="fab fa-twitter"></i></a>
+            </div>
+            <p>&copy; Javeria Mehmood. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

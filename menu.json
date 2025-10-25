@@ -1,0 +1,32 @@
+[
+    {
+        "name": "Caramel Macchiato",
+        "price": 650,
+        "description": "Freshly steamed milk with vanilla-flavored syrup, marked with espresso and caramel drizzle.",
+        "image": "https://images.unsplash.com/photo-1561047029-3000c68339ca?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+    },
+    {
+        "name": "Cold Brew Delight",
+        "price": 720,
+        "description": "Smooth cold brew coffee steeped for 20 hours, served over ice with a hint of vanilla.",
+        "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+    },
+    {
+        "name": "Hazelnut Mocha",
+        "price": 750,
+        "description": "Rich chocolate and hazelnut combined with espresso and steamed milk, topped with whipped cream.",
+        "image": "https://images.unsplash.com/photo-1572442388796-11668a67e53d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+    },
+    {
+        "name": "Vanilla Latte",
+        "price": 620,
+        "description": "Espresso combined with steamed milk and a touch of vanilla syrup for a subtly sweet flavor.",
+        "image": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80"
+    },
+    {
+        "name": "Cinnamon Dolce",
+        "price": 680,
+        "description": "Sweet cinnamon and buttery brown sugar flavors combined with espresso and steamed milk.",
+        "image": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+    }
+]
